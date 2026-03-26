@@ -1,0 +1,159 @@
+* {
+  text-decoration: none;
+  line-style: none;
+  box-sizing: border-box;
+}
+
+.header {
+  background: url("headerFlag.png") no-repeat center/ cover;
+  position: sticky;
+  top: 0;
+}
+
+.main {
+  background: url("bgMain.jpg") no-repeat center / cover;
+} 
+
+#container{
+  min-height: 100vh;
+}    
+
+.container{
+  min-height: 100vh;
+  min-width: 100vw;
+}    
+
+.footer {
+  display: flex;
+  justify-content: center;
+}
+
+body{
+  font-family: "Monteserrat", sans-serif;
+}
+
+nav {
+  height: 80px;
+  width: 100%;
+}
+
+label.logo {
+  color: white;
+  font-size: 25px;
+  line-height: 80px;
+  padding: 10px;
+  margin-left: 7px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+
+nav ul {
+  float: right;
+  margin-right:20px;
+}
+
+nav ul li {
+  display: inline-block;
+  line-height: 80px;
+  margin: 0 5px;
+}
+
+nav ul li a {
+  color: ghostwhite;
+  font-size: 17px;
+  padding: 7px 13px;
+  border-radius: 3px;
+  text-transform: uppercase;
+}
+
+a.active,
+a:hover{
+  background: rgba(0, 255, 255, 0.65);
+  transition: 0.5s;
+  color: #009FE6;
+}
+
+.checkbtn {
+  font-size: 22px;
+  float: right;
+  line-height: 80px;
+  margin-top: px;
+  margin-right: 15px;
+  cursor: pointer;
+  display: none;
+}
+
+#check {
+  display: none;
+}
+
+@media (max-width: 1050px) {
+  label.logo{
+    padding-left: 10px;
+  }
+  
+  nav ul li a {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 890px) {
+  .checkbtn {
+    display: block;
+  }
+  
+  label.logo {
+    font-size: 22px;
+  }
+  
+  ul {
+    position: fixed;
+    width: 75%;
+    height: 100%;
+    background: #305172;
+    top: 80px;
+    left: -100%;
+    text-align: center;
+    transition: all 0.5s;
+  }
+  
+  nav ul li {
+    display: block;
+    margin: 50px 0;
+    line-height: 30px;
+  }
+  
+  nav ul li a {
+    font-size: 21px;
+  }
+  
+  a:hover,
+  a.active {
+    background: none;
+    color: #009EFF;
+  }
+  
+  #check:checked ~ ul {
+    left: 0;
+  }
+}
+
+p {
+  padding-bottom: 5px;
+}
+
+.first {
+  padding: 10px 0;
+}
+
+h1 {
+  font-size:25px;
+  font-weight: bold;
+  padding: 10px 0;
+}
+
+span {
+  font-size: 20px;
+  font-weight: 500;
+}
